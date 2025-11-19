@@ -1,0 +1,104 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial;
+  background:#eee;
+  padding:30px;
+}
+
+nav{
+  background:white;
+  padding:10px;
+  border-radius:10px;
+  box-shadow:0px 5px 10px rgba(0,0,0,0.1);
+  max-width:900px;
+  margin:auto;
+}
+
+.div{
+  list-style:none;
+  display:flex;
+}
+
+.div li{
+  margin-right:10px;
+}
+
+.div a{
+  padding:10px 15px;
+  text-decoration:none;
+  color:#444;
+  position:relative;
+  display:inline-block;
+  font-weight:bold;
+  border-radius:8px;
+
+  transition:0.2s;
+  outline:none;
+  transform-origin:center;
+}
+
+.div a::before{
+  content:"\25B6";
+  margin-right:5px;
+  font-size:12px;
+  opacity:0.7;
+}
+
+.div a::after{
+  content:"";
+  width:100%;
+  height:3px;
+  background:currentColor;
+  position:absolute;
+  left:0;
+  bottom:5px;
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:0.25s;
+  border-radius:3px;
+}
+
+.div a:hover{
+  background:#ddd;
+  color:#111;
+  transform:scale(1.1);
+  box-shadow:0px 5px 12px rgba(0,0,0,0.2);
+}
+
+.div a:hover::after{
+  transform:scaleX(1);
+}
+
+.div a:focus{
+  background:#ddd;
+  transform:scale(1.1);
+}
+
+.div a:focus-visible{
+  box-shadow:0 0 0 4px rgba(0,100,255,0.3);
+}
+
+.div a.active{
+  color:#0066ff;
+}
+
+.div a.active::after{
+  transform:scaleX(1);
+}
+
+
+
+  .div a{
+    width:100%;
+  }
+
+  .div a::after{
+    bottom:8px;
+  }
+
+    
